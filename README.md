@@ -9,8 +9,8 @@
 
 <p align="center">
   <b>Designed & Developed by</b><br/>
-  <b style="font-size:20px;">Dharun2712</b><br/>
-  📧 <a href="mailto:dharunkumarm2005@gmail.com">dharunkumarm2005@gmail.com</a>
+  <b style="font-size:20px;">ASHWANTH S</b><br/>
+  📧 <a href="mailto:dharunkumarm2005@gmail.com">ashwantht3@gmail.com</a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=120&section=footer"/>
